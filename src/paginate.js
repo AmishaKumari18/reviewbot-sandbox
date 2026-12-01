@@ -9,3 +9,5 @@ export function paginate(items, page, pageSize) {
 export function pageCount(total, pageSize) {
   return Math.floor(total / pageSize);
 }
+
+// Note: pagination is 1-based; callers pass the page number from the URL.
